@@ -4,9 +4,7 @@ GO
 USE CursosDb;
 GO
 
-/* =========================================================
-   ROLES
-   ========================================================= */
+  //* ROLES *//
 
 CREATE TABLE Roles
 (
@@ -20,9 +18,7 @@ CREATE TABLE Roles
 GO
 
 
-/* =========================================================
-   USUARIOS
-   ========================================================= */
+/* USUARIOS */
 
 CREATE TABLE Users
 (
@@ -44,9 +40,7 @@ CREATE TABLE Users
 GO
 
 
-/* =========================================================
-   USUARIOS - ROLES
-   ========================================================= */
+/* USUARIOS - ROLES */
 
 CREATE TABLE UserRoles
 (
@@ -69,9 +63,7 @@ CREATE TABLE UserRoles
 GO
 
 
-/* =========================================================
-   CATEGORÍAS
-   ========================================================= */
+/* CATEGORÍAS */
 
 CREATE TABLE Categories
 (
@@ -89,9 +81,7 @@ CREATE TABLE Categories
 GO
 
 
-/* =========================================================
-   CURSOS
-   ========================================================= */
+/* CURSOS */
 
 CREATE TABLE Courses
 (
@@ -130,9 +120,7 @@ CREATE TABLE Courses
 GO
 
 
-/* =========================================================
-   MÓDULOS / SECCIONES DEL CURSO
-   ========================================================= */
+/* MÓDULOS / SECCIONES DEL CURSO */
 
 CREATE TABLE CourseSections
 (
@@ -157,9 +145,7 @@ CREATE TABLE CourseSections
 GO
 
 
-/* =========================================================
-   LECCIONES
-   ========================================================= */
+/* LECCIONES */
 
 CREATE TABLE Lessons
 (
@@ -197,9 +183,7 @@ CREATE TABLE Lessons
 GO
 
 
-/* =========================================================
-   INSCRIPCIONES
-   ========================================================= */
+/* INSCRIPCIONES */
 
 CREATE TABLE Enrollments
 (
@@ -232,9 +216,7 @@ CREATE TABLE Enrollments
 GO
 
 
-/* =========================================================
-   PROGRESO DE LECCIONES
-   ========================================================= */
+/* PROGRESO DE LECCIONES */
 
 CREATE TABLE LessonProgress
 (
