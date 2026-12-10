@@ -14,7 +14,7 @@ import {
 export class AuthService {
   private readonly apiUrl = 'https://localhost:7000/api/Auth';
 
-  constructor(private readonly http: HttpClient) {}
+  constructor(private readonly http: HttpClient) { }
 
   login(credentials: LoginRequest): Observable<AuthResponse> {
     return this.http.post<AuthResponse>(
